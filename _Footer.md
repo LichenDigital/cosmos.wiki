@@ -1,0 +1,1 @@
+This is a custom footer. We'll see how we want to use this in the future. Probably link to the site etc.
